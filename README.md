@@ -10,3 +10,10 @@ O cenário simula laboratórios, administração e servidores usando VLANs, sub-
 2. Confira o endereço IP, a máscara e o gateway de uma estação configurada por DHCP.
 3. Em modo de simulação, envie um ping entre estações da mesma VLAN e entre duas VLANs. Observe os eventos ARP e ICMP.
 4. Em uma estação do cenário, abra `http://www.tads.ifrs.edu.br` para verificar o DNS e o servidor HTTP simulados.
+
+## Verificação no Packet Tracer 9.0
+
+- O `LAB1-PC1` recebeu endereço IPv4, máscara, gateway e DNS por DHCP.
+- O `DIR-PC1` e o `LAB1-PC1` alcançaram o `WEB-SERVER` por ICMP. No `LAB1-PC1`, o primeiro teste falhou e a nova tentativa passou.
+- O navegador simulado no `DIR-PC1` resolveu `www.tads.ifrs.edu.br` e abriu a página do servidor HTTP.
+- O teste entre `LAB1-PC1` e `LAB1-PC2` ficou bloqueado pelo aviso de que o `LAB1-PC2` não tinha portas funcionais.
